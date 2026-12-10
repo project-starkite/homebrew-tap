@@ -5,21 +5,21 @@
 class Kite < Formula
   desc "Secure scripting runtime for operational and agentic automation with Starlark"
   homepage "https://starkite.dev"
-  version "0.13.0"
+  version "0.13.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/project-starkite/starkite/releases/download/v0.13.0/kite_0.13.0_darwin_amd64.tar.gz"
-      sha256 "fc6bd288009319e0cae51bd29ccbcb6e6f73c38fab11f80650431dc1fa517eb9"
+      url "https://github.com/project-starkite/starkite/releases/download/v0.13.1/kite_0.13.1_darwin_amd64.tar.gz"
+      sha256 "f79cbd9fd340c03b4e3655c8e395e762f2da0c6995cc49af8f80492bf15d7017"
 
       define_method(:install) do
         bin.install "kite"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/project-starkite/starkite/releases/download/v0.13.0/kite_0.13.0_darwin_arm64.tar.gz"
-      sha256 "406293a22f598d61e96b5a1aedf7c9636e90dce0f9ba11f94a020ab488dbdba4"
+      url "https://github.com/project-starkite/starkite/releases/download/v0.13.1/kite_0.13.1_darwin_arm64.tar.gz"
+      sha256 "169d49d36f763b995869c6db74fdf4cc56f2fdfb40acc1b73a5c5a3e1fc2786f"
 
       define_method(:install) do
         bin.install "kite"
@@ -29,15 +29,15 @@ class Kite < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/project-starkite/starkite/releases/download/v0.13.0/kite_0.13.0_linux_amd64.tar.gz"
-      sha256 "834819d7dfb877bb5fac0f88e78b513b3c0b6e1dca90667cb0220227130c70a5"
+      url "https://github.com/project-starkite/starkite/releases/download/v0.13.1/kite_0.13.1_linux_amd64.tar.gz"
+      sha256 "3f459fe6f0a7385ed1df536d4e54c359c7f7ec6cbe95f5fff55b8b41d7322fbb"
       define_method(:install) do
         bin.install "kite"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/project-starkite/starkite/releases/download/v0.13.0/kite_0.13.0_linux_arm64.tar.gz"
-      sha256 "f7dfd95afc28d8cf715aaea9adbeffafbd5a7643e3d3493598c73f3b21fb2f0c"
+      url "https://github.com/project-starkite/starkite/releases/download/v0.13.1/kite_0.13.1_linux_arm64.tar.gz"
+      sha256 "141b6645b1ede3c007b2dcec91628aca1e13e1a750f7eb0d3c4d6c3fa3fc410b"
       define_method(:install) do
         bin.install "kite"
       end
